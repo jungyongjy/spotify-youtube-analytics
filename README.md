@@ -60,7 +60,7 @@ Despite being from vastly different genres, their songs matched in energies, int
 ## How to Run
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/YOUR_USERNAME/spotify-analytics.git](https://github.com/YOUR_USERNAME/spotify-analytics.git)
+    git clone https://github.com/jungyongjy/spotify-youtube-analytics.git
     ```
 2.  **Install dependencies:**
     ```bash
@@ -70,6 +70,6 @@ Despite being from vastly different genres, their songs matched in energies, int
     * Import the `spotify_data.sql` file into your local MySQL instance.
     * Create a `.env` file with your DB credentials.
 4.  **Run the Notebook:**
-    * Open `spotify_analysis.ipynb` in Jupyter or VS Code.
+    * Open `Open notebooks/02_exploratory_analysis.ipynb` in Jupyter or VS Code.
 ---
 *Author: Wong Jung Yong*
